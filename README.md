@@ -1,2 +1,5 @@
-# HayatSector-New-Horizons
-A large modification created from the assets of other modifications, adapting to the lore of the Hayat community - https://discord.gg/DvRYZetNqV
+# Hayat Sector: Fading Light
+
+A Barotrauma modpack adapted to the lore of the Hayat community, developed under the new name **Fading Light** (formerly New Horizons).
+
+Community Discord: https://discord.gg/DvRYZetNqV
